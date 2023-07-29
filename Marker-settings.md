@@ -8,3 +8,5 @@ Marker 1 is the reference but the other three can be set to 'delta', i.e. to a f
 Markers cannot be dragged outside the sweep frequency range.  'Delta' markers will stop at the start or stop frequency if Marker 1 is dragged too far, but the offset is maintained when Marker 1 is moved back.
 
 The markers can also be set to 'peak', in which case they will seek the peak associated with the marker's trace - the first four highest signals will be used.  The peak markers will not track signals below the 'M Pk Threshold' setting.
+
+The small '<' button next to M1 will move all enabled markers to the sweep start frequency.  The '^' button moves them to the sweep centre frequency.  Markers remain on their set frequency when disabled, so (referring to the screenshot) if M2 only is needed on the centre frequency it would be necessary to turn off M1 before pressing the '^' button and turn it on again afterwards.
