@@ -1,4 +1,4 @@
-The spectrum display can be moved, panned, zoomed using mouse-click-hold and drag.  By setting the cursor over one of the axes, they can be zoomed in and out (scale changed) using the scroll wheel.  
+The spectrum display can be moved using the mouse right-click-hold and drag.  By setting the cursor over one of the axes, they can be zoomed in and out (scale changed) using the scroll wheel or by mouse left-click-hold and drag.
 
 This is all standard [PyQtGraph](https://www.pyqtgraph.org/) functionality. 
 
