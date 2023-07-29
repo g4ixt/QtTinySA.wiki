@@ -1,6 +1,6 @@
 The spectrum display can be moved, panned, zoomed using mouse-click-hold and drag.  By setting the cursor over one of the axes, they can be zoomed in and out (scale changed) using the scroll wheel.  
 
-This is all standard PyQtGraph functionality.  [PyQtGraph](https://www.pyqtgraph.org/)  
+This is all standard [PyQtGraph](https://www.pyqtgraph.org/) functionality. 
 
 ![image](https://github.com/g4ixt/QtTinySA/assets/76836635/c448d7e5-57b7-48a9-89dd-1cf24663e5b2)
 
