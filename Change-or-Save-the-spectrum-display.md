@@ -6,4 +6,6 @@ Clicking on the small 'A' that appears in the bottom left corner when the mouse 
 
 Right-click on the graph brings up a menu where there are many options, for example in 'plot options' the X and Y grid can be turned on/off and its opacity can be changed.
 
-The 'export' option allows the graph data to be exported as CSV or various image files, or as a Matplotlib window.
+The 'export' option allows the graph data to be exported as CSV or various image files, or as a Matplotlib window.  
+
+![image](https://github.com/g4ixt/QtTinySA/assets/76836635/5d222b6a-c1e3-40a3-b316-b7d887553234)
