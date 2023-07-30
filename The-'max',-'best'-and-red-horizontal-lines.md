@@ -4,4 +4,4 @@ The dashed red line, labelled 'max', is at 0dBm, which is the suggested maximum 
 
 The dashed blue line, labelled 'best', is at -25dBm which is the recommended maximum for best accuracy measurements.
 
-Refer to the [TinySA ultra specification](https://tinysa.org/wiki/pmwiki.php?n=TinySA4.Specification).
+Refer to the [TinySA Ultra specification](https://tinysa.org/wiki/pmwiki.php?n=TinySA4.Specification).
