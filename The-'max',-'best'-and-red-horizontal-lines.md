@@ -2,6 +2,6 @@ The solid red line is at +6dBm, as a reminder that it is the absolute maximum in
 
 The dashed red line, labelled 'max', is at 0dBm, which is the suggested maximum input power of +0dBm with internal attenuation in automatic mode.
 
-The dashed blue line, labelled 'best', is at -25dBm which is the recommended maximum for best measurements.
+The dashed blue line, labelled 'best', is at -25dBm which is the recommended maximum for best accuracy measurements.
 
 Refer to the [specification](https://tinysa.org/wiki/pmwiki.php?n=TinySA4.Specification).
