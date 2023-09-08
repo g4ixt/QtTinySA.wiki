@@ -1,5 +1,5 @@
 When the programme starts, it is set to manual Resolution Bandwidth (RBW) and automatic calculation of Points.  
-The number of scan points is calculated using the formula:  
+The number of scan points is calculated using the formula below, with a maximum of 30,000 and minimum of 100:  
 
 Points = (Frequency Span in kHz) / (RBW in kHz / 2)  
 
