@@ -5,7 +5,7 @@ Points = (Frequency Span in kHz) / (RBW in kHz / 2)
 
 ![ScanPoints_20230908_170051](https://github.com/g4ixt/QtTinySA/assets/76836635/1a363664-ee08-4da6-b99f-cc4d4771fc85)
 
-It's not possible to have auto scan points and auto RBW because the RBW is not known - it can't be retrieved from the TinySA.  
+It's not possible to have auto scan points and auto RBW because the RBW is not known - it can't be retrieved from the TinySA. 
 Once RBW is set to 'auto' using the drop-down box, the Scan Points can be set manually.  
 
 Both RBW and Scan Points can be set manually.  
