@@ -1,4 +1,4 @@
-![image](https://github.com/g4ixt/QtTinySA/assets/76836635/c0e0599e-d31c-469d-b293-0555e1d88eef)
+![image](https://github.com/g4ixt/QtTinySA/assets/76836635/fd6c28de-a27d-4949-a44b-92dad39e75d9)
 
 The markers are green vertical lines.  When the scan is running, they show their set frequency and the associated signal level in dBm.
 each marker is associated with a trace (see 'Trace settings').
