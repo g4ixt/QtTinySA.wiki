@@ -4,12 +4,12 @@ No user action is necessary, it just saves the last used configuration and loads
   
 For running in Python, it is necessary to have the following files in a single folder:
   
-QtTSAprefs.db
-QtTinySA.py
-QtTinySpectrum.py
-QtTSApreferences.py
-tinySAsmall.png
-tinySA.ico
+QtTSAprefs.db  
+QtTinySA.py  
+QtTinySpectrum.py  
+QtTSApreferences.py  
+tinySAsmall.png  
+tinySA.ico  
   
 The programme save settings in a SQLite database 'QtTinySAprefs.db'.  As the programme is used, this is updated.  A default database is also in the folder which can be re-named 'QtTinySAprefs.db' if necessary, e.g. if the database is damaged.  The database can be viewed and amended if desired using [DB Browser for SQLite ](http://sqlitebrowser.org).  If some parts of the database are amended, QtTinySA may stop working.
   
