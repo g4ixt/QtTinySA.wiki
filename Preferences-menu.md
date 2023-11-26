@@ -6,6 +6,6 @@ From v0.8.0, clicking settings > preferences brings up the preferences dialogue 
   
 The Signal Level reminder lines can be turned on and off.
   
-The Frequency Bands that are shown in the 'Bands' combo box can be amended, set visible or not, and rows can be deleted and added.  In-cell editing is possible for existing rows and the database is updated when the cell is exited - e.g. by Tab.  It is necessary to use the arrow keys for deletion and addition of rows, clicking in the row is not supported.
+The Frequency Bands that are shown in the 'Bands' combo box can be amended, set visible or not, and rows can be deleted and added.  In-cell editing is possible for existing rows and the database is updated when the cell is exited - e.g. by Tab.  It is necessary to use the arrow keys for deletion and addition of rows; clicking in the row is not supported.
   
 All preferences are stored in the database when the dialogue box is closed.  There is no 'undo changes'.
