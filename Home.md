@@ -4,12 +4,12 @@ Installation Notes:
 
 To use the python programme, the following files are needed and should all be in the same directory folder:
 
-QtTinySA.py
-QtTinySpectrum.py
-QtTinySApreferences.py
-QtTinySAprefs.db
-tinySA.ico
-tinySAsmall.png
+QtTinySA.py  
+QtTinySpectrum.py  
+QtTinySApreferences.py  
+QtTinySAprefs.db  
+tinySA.ico  
+tinySAsmall.png  
 
 There is also a 'backup' of the database, 'QtTinySAprefs_default.db' which can be used to replace 'QtTinySAprefs.db' if needed.  The database is in the '_internal' folder.
 
