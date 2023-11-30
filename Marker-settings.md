@@ -10,4 +10,4 @@ Markers dragged outside the sweep frequency range top showing the signal level. 
 
 The markers can also be set to 'peak', in which case they will seek the _peak associated with the marker's trace_ - the first four highest signals will be used.  The peak markers will not track signals below the 'M Pk Threshold' setting.
 
-The small '<' button next to M1 will move all enabled markers to the sweep start frequency.  The '^' button sets them spaced through the sweep range.  Markers remain on their set frequency when disabled, so (referring to the screenshot) if M2 only is needed on the centre frequency it would be necessary to turn off M1 before pressing the '^' button and turn it on again afterwards.
+The small '<' button next to M1 will move all enabled markers to the sweep start frequency.  The '^' button sets them spaced through the sweep range.  Markers remain on their set frequency when disabled, so (referring to the screenshot) if M2 only is needed at the start frequency it would be necessary to turn off M1 before pressing the '<' button and turn it on again afterwards.
