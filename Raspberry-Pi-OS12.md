@@ -16,4 +16,4 @@ From the desktop, open a Terminal, cd to the QtTinySA directory and run the prog
   
 python3 QtTinySA.py  
   
-The 3D graph doesn't work across a X11 remote desktop session such as X2Go.  Not yet tested with WayVNC.
+The 3D graph doesn't work across a X11 remote desktop session such as X2Go, but it does work with VNC when using Wayland and TigerVNC.
