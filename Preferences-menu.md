@@ -4,7 +4,7 @@ From v0.8.0, clicking settings > preferences brings up the preferences dialogue 
 
 The 'Preset Bands and Markers' table can be amended, items set visible True/False, and rows can be deleted, added, imported and exported.  In-cell editing is possible for existing rows and the database is updated when the cell is exited - e.g. by Tab.
   
-To 'delete' a row, a cell or row is clicked in and the button pressed.  Only one row can be deleted at a time.
+To 'delete' a row, a cell or row is clicked in and the button pressed.  Only one row can be deleted at a time.  Added rows are sorted in frequency order after entry.
 
 Importing a QtTinySA 'CSV' export is possible, as is import of a 'CSV' file with columns frequency, name and colour.
 
