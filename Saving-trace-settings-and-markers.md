@@ -11,6 +11,8 @@ QtTSApreferences.py
 tinySAsmall.png  
 tinySA.ico  
   
-The programme save settings in a SQLite database 'QtTinySAprefs.db'.  As the programme is used, this is updated.  A default database is also in the folder which can be re-named 'QtTinySAprefs.db' if necessary, e.g. if the database is damaged.  The database can be viewed and amended if desired using [DB Browser for SQLite ](http://sqlitebrowser.org).  If some parts of the database are amended, QtTinySA may stop working.
+The programme save settings in a SQLite database 'QtTinySAprefs.db'.  As the programme is used, this is updated.  The database can be viewed and amended if desired using [DB Browser for SQLite ](http://sqlitebrowser.org).  If some parts of the database are amended, QtTinySA may stop working.
+
+The default configuration database 'QtTSAprefs.db' is now copied to a user configuration directory when the programme is first run and the default is not changed.  The database in the user folder, 'QtTSAprefs.db', can be replaced if necessary, e.g. if the database is damaged.  The directory is determined by the Operating System but can be identified from the terminal logging messages, or from the Help > about menu in QtTinySA.
   
-In future updates of QtTinySA, the database is not likely to be backwards-compatible.  The sqlitebrowser can export and import tables as CSV.
+In updates of QtTinySA, the database is not likely to be backwards-compatible.
