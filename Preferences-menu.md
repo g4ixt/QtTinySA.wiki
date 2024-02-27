@@ -1,6 +1,6 @@
 From v0.8.0, clicking settings > preferences brings up the preferences dialogue box.
   
-![image](https://github.com/g4ixt/QtTinySA/assets/76836635/c21f9249-58b1-42c1-a33e-c3fc29163149)
+![Preferences](https://github.com/g4ixt/QtTinySA/assets/76836635/b61fe99b-c0cd-4e91-a0c7-eae56fcf1ca2)
   
 "Auto Points" preferences include choosing to set Best Power Accuracy and limits for the maximum and minimum number of points that are set automatically.
   
