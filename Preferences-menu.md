@@ -2,14 +2,18 @@ From v0.8.0, clicking settings > preferences brings up the preferences dialogue 
   
 ![Preferences](https://github.com/g4ixt/QtTinySA/assets/76836635/b61fe99b-c0cd-4e91-a0c7-eae56fcf1ca2)
 
-The 'Preset Bands and Markers' can be amended, set visible True/False, and rows can be deleted, added, imported and exported.  In-cell editing is possible for existing rows and the database is updated when the cell is exited - e.g. by Tab.
+The 'Preset Bands and Markers' table can be amended, items set visible True/False, and rows can be deleted, added, imported and exported.  In-cell editing is possible for existing rows and the database is updated when the cell is exited - e.g. by Tab.
   
-Click a row to 'delete' and press the button.  Only one row can be deleted at a time.
+To 'delete' a row, a cell or row is clicked in and the button pressed.  Only one row can be deleted at a time.
 
-Importing a QtTinySA 'CSV' export is possible, as is import of a 'CSV' file 
+Importing a QtTinySA 'CSV' export is possible, as is import of a 'CSV' file with columns frequency, name and colour.
+
+The Signal Level reminder lines can be individually turned on and off.
+
+The default detection threshold for the peak tracking markers can be set.
   
-"Auto Points" preferences include choosing to set Best Power Accuracy and limits for the maximum and minimum number of points that are set automatically.
+"Auto Points" preferences include choosing the number of points per Resolution Bandwidth (2 for lowest scan speed, 3 for best power accuracy) and limits can be set for the maximum and minimum number of points (that are set automatically).
   
-The Signal Level reminder lines can be turned on and off.
+Future feature:  The boxes for LO Offset do nothing at present.
   
-All preferences are stored in the database when the dialogue box is closed.  There is no 'undo changes'.
+All preferences are stored in the database when the dialogue box is closed.  There is no 'undo changes'.  The database is located in a user configuration folder and the path to this is shown in the 'about' menu.
