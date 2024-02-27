@@ -1,4 +1,4 @@
-From v0.8.0, clicking settings > preferences brings up the preferences dialogue box.
+From v0.8.0, clicking settings > preferences brings up the preferences dialogue box.  The screenshot below shows v0.10.0 onwards.
   
 ![Preferences](https://github.com/g4ixt/QtTinySA/assets/76836635/b61fe99b-c0cd-4e91-a0c7-eae56fcf1ca2)
 
@@ -16,4 +16,4 @@ The default detection threshold for the peak tracking markers can be set.
   
 Future feature:  The boxes for LO Offset do nothing at present.
   
-All preferences are stored in the database when the dialogue box is closed.  There is no 'undo changes'.  The database is located in a user configuration folder and the path to this is shown in the 'about' menu.
+All preferences are stored in the database when the dialogue box is closed.  There is no 'undo changes'.  The database is located in a user configuration folder and the path to this is shown in Help > about.
