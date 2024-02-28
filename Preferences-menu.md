@@ -6,7 +6,7 @@ The 'Preset Bands and Markers' table can be amended, items set visible True/Fals
   
 To 'delete' a row, a cell or row is clicked in and the button pressed.  Only one row can be deleted at a time.  Added rows are sorted in frequency order after entry.
 
-Importing a QtTinySA 'CSV' export is possible, as is import of a 'CSV' file with columns frequency, name and colour.
+Importing a QtTinySA 'CSV' export is possible, as is import of a 'CSV' file typically used for 'RF microphones' with columns ID, frequency, name and colour (ID is not imported).
 
 The Signal Level reminder lines can be individually turned on and off.
 
