@@ -1,5 +1,5 @@
 Connecting the Tiny SA has to be done in a specific manner to get a reliable connection.
-1. Connect USB cable.
+1. Connect USB cable between PC and SA.
 2. Switch on the Tiny SA.
 3. Start the program.
 
