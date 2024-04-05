@@ -1,9 +1,9 @@
 The 3D spectrum uses the OpenGL surface plot feature of PyQtGraph to show how the spectrum changes over time.  It is disabled by default, so as not to overload low performance computers although it works fine at default settings on, for example, a Lenovo Ideapad 110s that has the N3060 CPU and 2GB RAM.
 
-After making the desired sweep settings on the 'Analyser' tab, go to the '3D Spectrum' tab.  Leave the shader settings as default, tick 'Enable 3D' and press Run
+After making the desired sweep settings on the 'Analyser' tab, go to the '3D Spectrum' by pressing the > button to the left of 'Run'.  Leave the shader settings as default unless you have a better idea.  Please tell me if you find better settings.  
 
-![image](https://github.com/g4ixt/QtTinySA/assets/76836635/e52c6987-195c-4a83-bce9-70a19276ab64)
-
+![3D_20240404_143445](https://github.com/g4ixt/QtTinySA/assets/76836635/39949e80-8bc9-46a9-8f16-403badb335b9)
+  
 PyQtGraph does not provide any options for the 3D graph, but it can be zoomed, panned and rotated using the mouse and scroll buttons.
 
 ![image](https://github.com/g4ixt/QtTinySA/assets/76836635/267e6733-4423-450e-8609-bbc8f1378f41)
