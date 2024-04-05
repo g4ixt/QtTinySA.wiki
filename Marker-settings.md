@@ -1,5 +1,5 @@
 
-![Markers](https://github.com/g4ixt/QtTinySA/assets/76836635/8c5f1aee-88eb-4652-8e79-dd2bdf026434)
+![Markers_20240405_164218](https://github.com/g4ixt/QtTinySA/assets/76836635/1b1269dc-babb-439f-8051-2ba1c836b553)
   
 The markers are vertical dotted lines, set to the same colour as their associated trace (see 'trace settings').  
 When the scan is running, they show their set frequency and the associated signal level in dBm.  This label can be dragged vertically.  
