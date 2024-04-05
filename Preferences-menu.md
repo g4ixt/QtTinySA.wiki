@@ -1,7 +1,7 @@
 From v0.8.0, clicking settings > preferences brings up the preferences dialogue box.  The screenshot below shows v0.10.0 onwards.
+   
+![Preferences_20240404_143501](https://github.com/g4ixt/QtTinySA/assets/76836635/f65dd04e-0881-4e73-9096-afe058554b52)
   
-![Preferences](https://github.com/g4ixt/QtTinySA/assets/76836635/b61fe99b-c0cd-4e91-a0c7-eae56fcf1ca2)
-
 The 'Preset Bands and Markers' table can be amended, items set visible True/False, and rows can be deleted, added, imported and exported.  In-cell editing is possible for existing rows and the database is updated when the cell is exited - e.g. by Tab.
   
 To 'delete' a row, a cell or row is clicked in and the button pressed.  Only one row can be deleted at a time.  Added rows are sorted in frequency order after entry.
