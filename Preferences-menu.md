@@ -1,4 +1,4 @@
-From v0.8.0, clicking settings > preferences brings up the preferences dialogue box.  The screenshot below shows v0.10.0 onwards.
+From v0.8.0, clicking settings > preferences brings up the preferences dialogue box.
    
 ![Preferences_20240404_143501](https://github.com/g4ixt/QtTinySA/assets/76836635/f65dd04e-0881-4e73-9096-afe058554b52)
   
