@@ -14,7 +14,7 @@ PyQtGraph does not provide any options for the 3D graph, but it can be zoomed, p
 
 ![image](https://github.com/g4ixt/QtTinySA/assets/76836635/0077d31f-0e6d-4bfe-adf7-5853a286ae24)
 
-It is best to close and re-open the programme after enabling and running the 3D graph, or it might cause problems.  Sometimes panning/zooming can cause the application to hang.
+Sometimes panning/zooming can cause the application to hang.
 
 Example: The 30MHz calibration signal measured at 1kHz resolution bandwidth and 100kHz span  
 ![image](https://github.com/g4ixt/QtTinySA/assets/76836635/cb161bf5-0c74-458d-820b-dc936f66ad36)
