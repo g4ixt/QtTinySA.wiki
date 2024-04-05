@@ -5,7 +5,9 @@ After making the desired sweep settings on the 'Analyser' tab, go to the '3D Spe
 ![3D_20240404_143445](https://github.com/g4ixt/QtTinySA/assets/76836635/39949e80-8bc9-46a9-8f16-403badb335b9)
   
 PyQtGraph does not provide any options for the 3D graph, but it can be zoomed, panned and rotated using the mouse and scroll buttons.
-
+  
+(old screenshots below)
+  
 ![image](https://github.com/g4ixt/QtTinySA/assets/76836635/267e6733-4423-450e-8609-bbc8f1378f41)
 
 ![image](https://github.com/g4ixt/QtTinySA/assets/76836635/a1487489-0629-4857-acc0-57d706869ccc)
