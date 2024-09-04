@@ -1,4 +1,4 @@
-Welcome to the QtTinySA wiki, updated for v0.10.0
+Welcome to the QtTinySA wiki, updated for v0.11.7
 
 Installation Notes:
 
@@ -15,8 +15,8 @@ The default configuration database 'QtTSAprefs.db' is now copied to a user confi
   
 /home/username/.config/QtTinySA  
 or in Windows 11:  
-C:\Users\username\AppData\Local\QtTinySA\QtTinySA  
+C:\Users\username\AppData\Local\QtTinySA  
   
-To use the executables, the entire folder, e.g. QtTinySA, and its '_internal' sub-folder (if present) is needed.  For Linux the compressed folder is QtTinySA and for Windows it is QtTinySA-Win11.
+To use the executables, the entire folder, e.g. QtTinySA, and its '_internal' sub-folder (if present) is needed.  For Linux the compressed folder is QtTinySA.tar.gz and for Windows it is QtTinySA.zip.
 
-I have not yet been successful in building a raspberry Pi OS12 64-bit executable.
+I have not yet been successful in building a raspberry Pi OS12 64-bit executable but the python code runs fine on my Pi4.
