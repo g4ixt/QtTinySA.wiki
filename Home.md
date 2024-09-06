@@ -2,6 +2,8 @@ Welcome to the QtTinySA wiki, updated for v0.11.7
 
 Installation Notes:
 
+NB: v0.11.7 Requires firmware 1.4.120 or newer.  For best scanning speed, firmware 1.4.177 or later is needed.
+
 To use the Python programme, the following files are needed and should all be in the same directory folder:
 
 QtTinySA.py  
