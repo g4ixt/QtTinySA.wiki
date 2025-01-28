@@ -2,7 +2,7 @@ Clicking settings > preferences on the menu brings up the preferences dialogue b
    
 ![Preferences](https://github.com/user-attachments/assets/04987f52-bc71-4b5d-966e-678c67d213e1)
   
-The 'Bands and Markers' table can be amended, items set visible True/False, marker clours changed and rows can be deleted, added, imported and exported.  In-cell editing is possible for existing rows; the database is updated ** ONLY when the cell is exited - e.g. by Tab**.
+The 'Bands and Markers' table can be amended, items set visible True/False, marker colours changed and rows can be deleted, added, imported and exported.  In-cell editing is possible for existing rows; the database is updated **ONLY when the cell is exited - e.g. by Tab**.
   
 To 'delete' a row, a **row is clicked in** and the button pressed.  A single row can be deleted, or all rows deleted as selected by the filter.  There is no confirmation for 'delete all,' it does what it says.  Added rows are sorted in frequency order after entry.
 
