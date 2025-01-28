@@ -1,4 +1,4 @@
-The trace and marker settings are saved when the programme is closed and re-opened.  No user action is necessary, it just saves the last used configuration and loads it again at startup.  Scan memory size and marker peak threshold are not saved.
+The trace and marker settings are saved when the programme is closed and re-opened.  No user action is necessary, it just saves the last used configuration and loads it again at startup.  The waterfall/3D time axis depth and marker peak threshold are not saved.
   
 The programme saves settings in a SQLite database 'QtTSAprefs.db'.  As the programme is used, this is updated.  The database can be viewed and amended if desired using [DB Browser for SQLite ](http://sqlitebrowser.org).  **If some parts of the database are amended, QtTinySA may stop working.**
   
