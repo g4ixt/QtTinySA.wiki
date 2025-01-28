@@ -16,9 +16,11 @@ tinySA.icns (on macOS)
 
 The default configuration database 'QtTSAprefs.db' is copied to a user configuration directory when the programme is first run.  If an earlier version is present it may need to be deleted manually if a new release requires it (this will be noted in the release comments). The directory is determined by the Operating System but can be identified from the terminal logging messages, or from 'about' in QtTinySA.  It should be something like this:
   
-/home/username/.config/QtTinySA  or in Windows 11:  C:\Users\username\AppData\Local\QtTinySA  
-or in macOS:  
-/Users/username/Library/Application Support/QtTinySA
+/home/username/.config/QtTinySA  
+_or in Windows 11:  _
+C:\Users\username\AppData\Local\QtTinySA  
+_or in macOS:  _
+/Users/username/Library/Application Support/QtTinySA  
   
 To use the executables, the entire folder, e.g. QtTinySA, and its '_internal' sub-folder (if present) and the database are needed.
 
