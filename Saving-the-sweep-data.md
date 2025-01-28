@@ -10,4 +10,4 @@ The CSV file is transposed.  Each column is a sweep and the rows are the reading
    
 ![Save_sweep_CSV](https://github.com/user-attachments/assets/edc99848-fa9f-44f0-b44f-7304749fcd05)
   
-The first row of the spreadsheet records the date/time it was saved, start and stop frequency in Hz, frequency step Hz number of points and the RBW.  There is a reminder that columns are sweeps.
+The first row of the spreadsheet records the date/time it was saved, start and stop frequency in Hz, frequency step Hz, number of points and the Resolution Bandwidth used.  There is a reminder that columns are sweeps.
