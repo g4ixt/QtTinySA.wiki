@@ -9,3 +9,5 @@ Although for the waterfall and 3D display the array is 'rolling', the programme 
 The CSV file is transposed.  Each column is a sweep and the rows are the readings for that sweep.  This is because there can be up to 30,000 readings but only up to 200 sweeps and it's generally easier to use many rows in a spreadsheet or database rather than many columns.
    
 ![Save_sweep_CSV](https://github.com/user-attachments/assets/edc99848-fa9f-44f0-b44f-7304749fcd05)
+  
+The first row of the spreadsheet records the date/time it was saved, start and stop frequency in Hz, frequency step Hz number of points and the RBW.  There is a reminder that columns are sweeps.
