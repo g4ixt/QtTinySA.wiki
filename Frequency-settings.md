@@ -2,7 +2,7 @@
 ![freq_setting](https://github.com/user-attachments/assets/8acb5dd7-33cf-4b4f-a91f-20af612e3fb8)
   
 The upper pair of spin-boxes (87.5MHz and 108MHz in the screenshot) set the start frequency (left) and stop frequency (right).
-The lower pair set the centre frequency (left) and span (right).
+The lower pair set the centre frequency (left) and span (right).  The spectrum display can also be dragged and zoomed with the mouse and if the '<>' button to the right of the 'stop frequency' button is clicked the sweep and span will be set to those values and sweeping re-started.
   
 When a frequency is changed, the 'enter' or 'tab' key must be pressed or it will not be activated.
   
