@@ -8,7 +8,7 @@ PyQt5==5.15.10
 PyQt5-sip  
 pyqtgraph  
 pyserial  
-pillow==11.1.0  
+pillow==11.1.0  (for macOS)
    
 You may need to add the Qt5 SQLite 3 database driver (libqt5sql5-sqlite) and Python3 bindings for QT5's SQL Module.   
   
