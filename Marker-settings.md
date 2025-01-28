@@ -1,10 +1,8 @@
-
-![Markers_20240405_164218](https://github.com/g4ixt/QtTinySA/assets/76836635/1b1269dc-babb-439f-8051-2ba1c836b553)
+![Markers](https://github.com/user-attachments/assets/d5d623ec-1368-4650-aab6-47e9b8d82b7f)
   
-The markers are vertical dotted lines, set to the same colour as their associated trace (see 'trace settings').  
-When the scan is running, they show their set frequency and the associated signal level in dBm.  This label can be dragged vertically.  
-
-Marker 1 is the reference but the other three can be set to 'delta', i.e. to a fixed frequency offset from Marker 1.  The offset 'delta' is set by clicking on a marker and dragging it.  From v0.10.0, The label shows a 'delta' symbol and the frequency offset.  When delta markers are set, Marker 1 switches to a solid line when it is dragged to a different frequency.
+The markers are vertical yellow lines labelled with their number and an arrow pointing upwards.  When the scan is running, they show their set frequency in MHz at the top left of the screen and the associated signal level in dBm.
+  
+All markers can have an associated 'delta marker' enabled.  This is toggled on/off by clicking the marker line.  Dragging the delta marker with the mouse sets its frequency offset from the main marker. The delta marker label shows a 'delta' symbol and the frequency offset.  When delta markers are set
 
 Markers dragged outside the sweep frequency range stop showing the signal level.
   
