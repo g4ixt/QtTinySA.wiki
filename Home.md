@@ -12,6 +12,7 @@ QtTinySApreferences.py
 QtTSAprefs.db  (but see below)  
 tinySA.ico  
 tinySAsmall.png  
+tinySA.icns (on macOS)
 
 The default configuration database 'QtTSAprefs.db' is copied to a user configuration directory when the programme is first run.  If an earlier version is present it may need to be deleted manually if a new release requires it (this will be noted in the release comments). The directory is determined by the Operating System but can be identified from the terminal logging messages, or from 'about' in QtTinySA.  It should be something like this:
   
