@@ -1,8 +1,8 @@
 The sweep data can be saved continuously to CSV files whilst a scan is running.  This is enabled in the 'preferences' screen and defaults back to 'off' when the programme is closed, i.e. it must be enabled each time the programme is opened.
   
-![Save_sweep](https://github.com/user-attachments/assets/be8cdbde-d427-4f92-929b-678424df11ca)
-
 When the 'run' button is pressed with this enabled, the waterfall/3D memory array fills up with sweep readings until it is full (set by the spinbox at the bottom left of the main screen).  A separate thread launches (which is logged in the terminal) and saves a CSV file into the folder where QtTinySA is running, named as the date/time when the array was full.
+  
+![Save_sweep](https://github.com/user-attachments/assets/be8cdbde-d427-4f92-929b-678424df11ca)
   
 Although for the waterfall and 3D display the array is 'rolling', the programme waits for another block of sweeps to complete and then saves another file, and so on until 'Stop' is pressed.  It starts again if 'Run' is pressed.  When 'Stop' is pressed the incomplete block is lost.
   
