@@ -22,7 +22,7 @@ The tinySA's date and time can be set to sync with the PC.
   
 If multiple devices are connected, one can be chosen to use.
   
-The display update interval can be set between 5mS and 100mS.  On low-performance devices like the Pi3b setting it to 100mS will prevent it being frozen by GUI updates.
+The display update interval can be set between 5mS and 200mS.  On low-performance devices like the Pi3b setting it to 100mS will prevent it being frozen by GUI updates.
 
 There is an option to continuously save sweep data to CSV files.  See the relevant Wiki section for more information.
   
