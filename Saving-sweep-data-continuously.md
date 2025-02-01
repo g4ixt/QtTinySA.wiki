@@ -13,5 +13,5 @@ The CSV file is transposed.  Each column is a sweep and the rows are the reading
   
 The first column is the measurement frequency and each column after are successive sweep readings for that frequency.
   
-Note:
+Note:  
 If the settings are high RBW, very few measurement points and low sweep 'memory depth' number, the scans will be very fast and the file writing may not be able to keep up.  I haven't tested this because it makes no sense to me to do that.
