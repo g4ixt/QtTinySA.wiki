@@ -5,7 +5,7 @@ YYYY-MM-DD-HHMMSS_RBWxxx.csv
   
 ![Save_sweep](https://github.com/user-attachments/assets/be8cdbde-d427-4f92-929b-678424df11ca)
   
-Although for the waterfall and 3D display the array is 'rolling', the programme waits for another block of sweeps to complete and then saves another file, and so on until 'Stop' is pressed.  It starts again if 'Run' is pressed.  When 'Stop' is pressed the incomplete block is lost.
+Although for the waterfall and 3D display the array is 'rolling', the programme waits for another block of sweeps to complete and then saves another file, and so on until 'Stop' is pressed.  It starts again if 'Run' is pressed.  When 'Stop' is pressed the incomplete block may be lost.
   
 The CSV file is transposed.  Each column is a sweep and the rows are the readings for that sweep.  This is because there can be up to 30,000 readings but only up to 200 sweeps and it's generally easier to use many rows in a spreadsheet or database rather than many columns.
    
