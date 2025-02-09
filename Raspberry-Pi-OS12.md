@@ -1,5 +1,8 @@
-Running the Python programme QtTinySA on a fresh installation of Pi OS 12 'bookworm'.  Python3 is installed by default with the OS.  
+For version v1.0.2 I have been able to compile a PiOS12 executable.  This is in the [releases folder](https://github.com/g4ixt/QtTinySA/releases) as QtTinySA_arm64.tar.gz
   
+**Python**
+  
+Running the Python programme QtTinySA on a fresh installation of Pi OS 12 'bookworm'.  Python3 is installed by default with the OS.   
 It is necessary to install 'python3-pyqtgraph' and 'python3-pyqt5.qtsql' using the package manager or at the command line:  
   
 sudo apt install python3-pyqtgraph  
