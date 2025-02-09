@@ -1,4 +1,4 @@
-For version v1.0.2 I have been able to compile a PiOS12 executable.  This is in the [releases folder](https://github.com/g4ixt/QtTinySA/releases) as QtTinySA_arm64.tar.gz
+For version v1.0.2 I have been able to compile a PiOS12 executable with "nuitka".  This is in the [releases folder](https://github.com/g4ixt/QtTinySA/releases) as QtTinySA_arm64.tar.gz
   
 **Python**
   
