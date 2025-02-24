@@ -24,4 +24,6 @@ _or in macOS:_
   
 To use the executables, the entire folder, e.g. QtTinySA, and its '_internal' sub-folder (if present) and the database are needed.
 
-I have not yet been successful in building a raspberry Pi OS12 64-bit executable but the python code runs fine on my Pi4 and it runs on a Pi3b if the 'display update interval' is set to 100mS in the 'preferences' screen.
+For version v1.0.2 I have been able to compile a PiOS12 executable with "nuitka". This is in the [releases folder](https://github.com/g4ixt/QtTinySA/releases) as QtTinySA_arm64.tar.gz
+  
+The python code runs fine on my Pi4 and it runs on a Pi3b if the 'display update interval' is set to 100mS in the 'preferences' screen.
