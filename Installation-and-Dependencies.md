@@ -6,7 +6,7 @@ If you get a serial exception on startup, add your username to the 'dialout' gro
 
 **To use the Ubuntu 24.04+ executable** from the [releases folder](https://github.com/g4ixt/QtTinySA/releases):
   
-Select the latest release and download 'QtTinySA.tar.gz'.  Extract it to your desired folder.
-Run the 'QtTinySA' app - it will copy the configuration database to your local .config folder.
+Select the latest release and download 'QtTinySA.tar.gz'.  Extract it and the configuration database QtTSAprefs.db to your desired folder.
+Run the 'QtTinySA' app - it will copy the configuration database to a local .config folder.
   
 **Windows (win- zip file) and macOS (mac- zip file) **are similar
