@@ -1,6 +1,6 @@
-The programme will generally detect the tinySA when it is connected, but if there are problems then do it in this order:
+The programme will generally detect the tinySA when it is connected, but if you have problems then do it in this order (and try a USB2 port rather than USB3):
   
-1. Connect the USB cable that came with the device between PC and tinySA.  Try a USB2 port rather than USB3 if you have problems.
+1. Connect the USB cable that came with the device between PC and tinySA.
 2. Switch on the tinySA.
 3. Start the 'QtTinySA' programme from the folder where you extracted it.
 4. You should see a reference to the tinySA version in the bottom left corner of the screen.
