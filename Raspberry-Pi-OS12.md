@@ -1,4 +1,4 @@
-For version v1.0.2 I have been able to compile a PiOS12 executable with "nuitka".  This is in the [releases folder](https://github.com/g4ixt/QtTinySA/releases) as QtTinySA_arm64.tar.gz
+I have been able to compile a PiOS12 (arm64) executable with "nuitka".  This is in the [releases folder] https://github.com/g4ixt/QtTinySA/releases).  It should work fine with the normal QtTinySA spectrum but for 3D the screen update interval may need to be increased to (say) 200mS in 'preferences' to avoid freezing the GUI.  
   
 **Python**
   
