@@ -9,10 +9,13 @@ Both upper and lower sidebands are shown, in different colours to distinguish th
 The graph shows the Phase Noise plot of an 1152MHz crystal oscillator (an old design by G4DDK) and is most likely showing the phase noise of the tinySA itself, as the crystal oscillator's phase noise should be be lower than the tinySA.
   
 <img width="797" height="631" alt="Phase_Noise_xtal_1152_200kHz" src="https://github.com/user-attachments/assets/2a537ea4-1a98-42f4-8cf1-197a3ca49f9e" />
-  
-  
+    
 # Signal Level Monitor
+  
+![signal_level_monitor](https://github.com/user-attachments/assets/1e0d49ae-41ed-4ed3-ba98-20a6e4527801)
 
+
+  
 # Antenna Pattern
 
 
