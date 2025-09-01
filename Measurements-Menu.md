@@ -13,6 +13,7 @@ The graph shows the Phase Noise plot of an 1152MHz crystal oscillator (an old de
 # Signal Level Monitor
   
 Up to four specific frequencies can be monitored over time to see how the level changes.  Turn on a 'normal' marker for each frequency to be monitored, run a scan and open the Measurements > Signal Level Monitor window.  The x-axis updates in real-time and the number of points can be set in the Settings > Preferences window.  At 100,000 points with a scan every 1s will give over 24h of monitoring.
+Both axes can be zoomed or moved as desired.
   
 ![signal_level_monitor](https://github.com/user-attachments/assets/1e0d49ae-41ed-4ed3-ba98-20a6e4527801)
 
