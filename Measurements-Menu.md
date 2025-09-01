@@ -23,6 +23,8 @@ The antenna pattern menu is intended to plot a polar graph of the radiation patt
   
 Set the marker to a desired frequency.  Open the Measurements > Antenna Pattern window.  Set the Full rotation time in seconds to match the rotator and the expected signal level reference (0dB=) when the antenna is pointing directly at the source.  It can be set to clockwise or anti-clockwise.  If 'beam up' is ticked, when the measurement has finished the whole pattern will be rotated so that the peak is upwards - this may not be perfectly aligned.  Start the scan running, then press 'Measure' at the same time as the rotator is started turning.  Fast scanning is needed and a strong signal.
   
+It is also possible to plot the pattern manually by selecting 'man'.  The number of scans for each point can be set and whether the max, min or average of those scans is used.  You set the heading and make each measurement, using the 'measure' button then increase the heading until all desired directions have been plotted.
+  
 Bear in mind that professional antenna patterns are measured in carefully controlled conditions.  You can expect reflections from local clutter to give an imperfect pattern compared to modelling.  If a local source is used it should be several hundred wavelengths away.
   
 <img width="603" height="628" alt="image" src="https://github.com/user-attachments/assets/02819d5a-3680-4ae2-96ef-e71e321f5ec9" />
