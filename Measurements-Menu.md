@@ -6,7 +6,7 @@ Set the carrier frequency roughly in the centre of the span and set Marker 1 to 
   
 Both upper and lower sidebands are shown, in different colours to distinguish them.  This is unusual for a Phase Noise plot but is so that 'spurs' can be more easily identified - both sidebands should be very similar and if a spike is present on one but not the other it is likely a spur.
   
-The graph below shows the Phase Noise plot of an 1152MHz crystal oscillator (a design from the 1980s by @G4DDK) and is most likely showing the phase noise of the tinySA itself as the crystal oscillator ought to be better
+The graph below shows the Phase Noise plot of an 1152MHz crystal oscillator (a design from the 1980s by G4DDK) and is most likely showing the phase noise of the tinySA itself as the crystal oscillator ought to be better
   
 <img width="797" height="631" alt="Phase_Noise_xtal_1152_200kHz" src="https://github.com/user-attachments/assets/2a537ea4-1a98-42f4-8cf1-197a3ca49f9e" />
   
