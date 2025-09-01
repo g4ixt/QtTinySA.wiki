@@ -19,7 +19,7 @@ Both axes can be zoomed or moved as desired.
   
 # Antenna Pattern
 
-The antenna pattern menu is intended to plot a polar graph of the radiation pattern (receiving) of a directional antenna, typically mounted on a rotator.  The outer 'ring' is the 0dB reference and the concentric ring steps are 10dB with the centre being -40dB. There is a red ring at -3dB so that the 3dB beamwidth can be identified easily.  Up to four frequencies can be plotted, using the four markers.
+The antenna pattern menu is intended to plot a log(10) polar graph of the radiation pattern (receiving) of a directional antenna, typically mounted on a rotator.  The outer 'ring' is the 0dB reference and the concentric ring steps are 10dB with the centre being -40dB. There is a red ring at -3dB so that the 3dB beamwidth can be identified easily.  Up to four frequencies can be plotted, using the four markers.
   
 Set the marker to a desired frequency.  Open the Measurements > Antenna Pattern window.  Set the Full rotation time in seconds to match the rotator and the expected signal level reference (0dB=) when the antenna is pointing directly at the source.  It can be set to clockwise or anti-clockwise.  If 'beam up' is ticked, when the measurement has finished the whole pattern will be rotated so that the peak is upwards - this may not be perfectly aligned.  Start the scan running, then press 'Measure' at the same time as the rotator is started turning.  Fast scanning is needed and a strong signal.
   
