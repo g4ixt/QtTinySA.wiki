@@ -30,4 +30,7 @@ It is also possible to plot the pattern manually by selecting 'man'.  The number
 Bear in mind that professional antenna patterns are measured in carefully controlled conditions.  You can expect reflections from local clutter to give an imperfect pattern compared to modelling.  If a local source is used it should be several hundred wavelengths away.
   
 <img width="603" height="628" alt="image" src="https://github.com/user-attachments/assets/02819d5a-3680-4ae2-96ef-e71e321f5ec9" />
- 
+
+The picture below shows a noise plot for four different frequencies using my pair of 23-ele Tonna antennas on 23cm.
+
+<img width="330" height="312" alt="image" src="https://github.com/user-attachments/assets/429a1ad0-44b9-40e7-a794-b239566e9771" />
