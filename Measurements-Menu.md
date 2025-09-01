@@ -1,5 +1,20 @@
-Phase Noise
+# Phase Noise
   
-Signal
+The tinySA can measure phase noise at chosen frequency offsets from the reference carrier, using its markers.  QtTinySA uses its own markers and plots phase noise on a graph.
+  
+Set the carrier frequency roughly in the centre of the span and set Marker 1 to 'max' and level '1' and linked to trace 1.  Set the span to double the required offset, typically between 0.2MHz and 2MHz, and run the sweep.  Now open the Measurements > Phase Noise window and wait for the scan to complete.  On the Phase Noise window, press the 'Centre' button, which will put marker 1 (set on the carrier) in the centre of the scan.  Wait for one or more scans to complete.  If desired, trace averaging can be used.
+  
+Both upper and lower sidebands are shown, in different colours to distinguish them.  This is unusual for a Phase Noise plot but is so that 'spurs' can be more easily identified - both sidebands should be very similar and if a spike is present on one but not the other it is likely a spur.
+  
+The graph below shows the Phase Noise plot of an 1152MHz crystal oscillator (a design from the 1980s by G4DDK) and is most likely showing the phase noise of the tinySA itself as the crystal oscillator ought to be better
+  
+<img width="797" height="631" alt="Phase_Noise_xtal_1152_200kHz" src="https://github.com/user-attachments/assets/2a537ea4-1a98-42f4-8cf1-197a3ca49f9e" />
+  
+  
+# Signal Level Monitor
+
+# Antenna Pattern
+
+
   
    
