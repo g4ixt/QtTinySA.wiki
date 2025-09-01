@@ -1,6 +1,6 @@
 # Phase Noise
   
-The tinySA can measure phase noise at chosen frequency offsets from the reference carrier, using its markers.  QtTinySA uses its own markers and plots phase noise on a graph.
+The [tinySA can measure phase noise](https://tinysa.org/wiki/pmwiki.php?n=TinySA4.PhaseNoise) at chosen frequency offsets from the reference carrier, using its markers.  QtTinySA uses its own markers and plots phase noise on a graph.
   
 Set the carrier frequency roughly in the centre of the span and set Marker 1 to 'max' and level '1' and linked to trace 1.  Set the span to double the required offset, typically between 0.2MHz and 2MHz, and run the sweep.  Now open the Measurements > Phase Noise window and wait for the scan to complete.  On the Phase Noise window, press the 'Centre' button, which will put marker 1 (set on the carrier) in the centre of the scan.  Wait for one or more scans to complete.  If desired, trace averaging can be used.
   
