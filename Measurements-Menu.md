@@ -16,11 +16,11 @@ Up to four specific frequencies can be monitored over time to see how the level 
 Both axes can be zoomed or moved as desired.
   
 ![signal_level_monitor](https://github.com/user-attachments/assets/1e0d49ae-41ed-4ed3-ba98-20a6e4527801)
-
-
   
 # Antenna Pattern
 
-
+The 
   
-   
+  
+<img width="603" height="628" alt="image" src="https://github.com/user-attachments/assets/02819d5a-3680-4ae2-96ef-e71e321f5ec9" />
+ 
