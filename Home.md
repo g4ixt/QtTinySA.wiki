@@ -1,4 +1,4 @@
-Welcome to the QtTinySA wiki.  [A Wiki update is in progress for v1.2 which will be released soon....]
+Welcome to the QtTinySA wiki.  [This Wiki has been updated for v1.2 which will be released soon....]
 
 Installation Notes:
 
