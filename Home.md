@@ -1,4 +1,4 @@
-Welcome to the QtTinySA wiki.
+Welcome to the QtTinySA wiki.  **_currently being updated for v2.0_**
 
 Installation Notes:
 
@@ -14,7 +14,21 @@ tinySA.ico
 tinySAsmall.png  
 tinySA.icns (on macOS)
 
-The default configuration database 'QtTSAprefs.db' is copied to a user configuration directory when the programme is first run.  If an earlier version is present it may need to be deleted manually if a new release requires it (this will be noted in the release comments). The directory is determined by the Operating System but can be identified from the terminal logging messages, or from 'about' in QtTinySA.  It should be something like this:
+_QtTinySA.py_
+_bands.ui_
+_fading.ui_
+_filebrowse.ui_
+_offset.ui_
+_pattern.ui_
+_phasenoise.ui_
+_settings.ui_
+_spectrun.ui_
+_tinySA.ico  _
+_tinySAsmall.png  _
+_tinySA.icns (on macOS)_
+_and the contents of the **modules** folder_
+
+The default configuration database 'QtTSAprefs.db' is copied to a user configuration directory when the programme is first run. The directory is determined by the Operating System but can be identified from the terminal logging messages, or from 'about' in QtTinySA.  It should be something like this:
   
 /home/username/.config/QtTinySA  
 _or in Windows 11:_
@@ -23,7 +37,5 @@ _or in macOS:_
 /Users/username/Library/Application Support/QtTinySA  
   
 To use the executables, the entire folder, e.g. QtTinySA, and its '_internal' sub-folder (if present) and the database are needed.
-
-For version v1.0.2 I have been able to compile a PiOS12 executable with "nuitka". This is in the [releases folder](https://github.com/g4ixt/QtTinySA/releases) as QtTinySA_arm64.tar.gz
   
-The python code runs fine on my Pi4 and it runs on a Pi3b if the 'display update interval' is set to 100mS in the 'preferences' screen.
+See the Pi section of the Wiki for appropriate info.
