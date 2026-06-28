@@ -22,11 +22,11 @@ _offset.ui_
 _pattern.ui_  
 _phasenoise.ui_  
 _settings.ui_  
-_spectrun.ui_  
+_spectrum.ui_  
 _tinySA.ico_  
 _tinySAsmall.png_  
 _tinySA.icns (on macOS)_  
-_and the contents of the **modules** folder_
+_and the **modules** folder with all its contents_
   
 The default configuration database 'QtTSAprefs.db' is copied to a user configuration directory when the programme is first run. The directory is determined by the Operating System but can be identified from the terminal logging messages, or from 'about' in QtTinySA.  It should be something like this:
   
