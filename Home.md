@@ -14,20 +14,20 @@ tinySA.ico
 tinySAsmall.png  
 tinySA.icns (on macOS)
 
-_QtTinySA.py_
-_bands.ui_
-_fading.ui_
-_filebrowse.ui_
-_offset.ui_
-_pattern.ui_
-_phasenoise.ui_
-_settings.ui_
-_spectrun.ui_
-_tinySA.ico  _
-_tinySAsmall.png  _
-_tinySA.icns (on macOS)_
+_QtTinySA.py_  
+_bands.ui_  
+_fading.ui_  
+_filebrowse.ui_  
+_offset.ui_  
+_pattern.ui_  
+_phasenoise.ui_  
+_settings.ui_  
+_spectrun.ui_  
+_tinySA.ico_  
+_tinySAsmall.png_  
+_tinySA.icns (on macOS)_  
 _and the contents of the **modules** folder_
-
+  
 The default configuration database 'QtTSAprefs.db' is copied to a user configuration directory when the programme is first run. The directory is determined by the Operating System but can be identified from the terminal logging messages, or from 'about' in QtTinySA.  It should be something like this:
   
 /home/username/.config/QtTinySA  
@@ -38,4 +38,4 @@ _or in macOS:_
   
 To use the executables, the entire folder, e.g. QtTinySA, and its '_internal' sub-folder (if present) and the database are needed.
   
-See the Pi section of the Wiki for appropriate info.
+See the Rasperry Pi section of 'installation & dependencies' for appropriate info.
