@@ -10,7 +10,6 @@ _**from the SRC folder:**_
 
 _QtTinySA.py_  
 _QtTSAprefs.db_
-
 _tinySA.ico_  
 _tinySAsmall.png_  
 _tinySA.icns (on macOS)_  
