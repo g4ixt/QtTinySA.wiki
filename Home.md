@@ -6,7 +6,8 @@ NB: Requires firmware 1.4.120 or newer.  For best scanning speed, firmware 1.4.1
 
 To use the Python programme, the following files are needed and must all be in the same directory folder:
 
-_from the SRC folder:_
+_**from the SRC folder:**_
+
 _QtTinySA.py_  
 _tinySA.ico_  
 _tinySAsmall.png_  
