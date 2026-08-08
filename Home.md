@@ -15,14 +15,6 @@ tinySAsmall.png
 tinySA.icns (on macOS)
 
 _QtTinySA.py_  
-_bands.ui_  
-_fading.ui_  
-_filebrowse.ui_  
-_offset.ui_  
-_pattern.ui_  
-_phasenoise.ui_  
-_settings.ui_  
-_spectrum.ui_  
 _tinySA.ico_  
 _tinySAsmall.png_  
 _tinySA.icns (on macOS)_  
@@ -36,6 +28,6 @@ C:\Users\username\AppData\Local\QtTinySA
 _or in macOS:_
 /Users/username/Library/Application Support/QtTinySA  
   
-To use the executables, the entire folder, e.g. QtTinySA, and its '_internal' sub-folder (if present) and the database are needed.
+The executables are either one-file binaries or folders with lots of files inside.  This depends on how they were compiled.  If the folder variety, the entire folder, e.g. QtTinySA, and its '_internal' sub-folder(s), and the database are are all needed.
   
 See the Rasperry Pi section of 'installation & dependencies' for appropriate info.
